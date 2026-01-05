@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MC Server Manager",
+    "slug": "mc-server-manager",
+    "scheme": "mcserver",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.anonymous.mcservermanager"
+    }
+  }
+}
